@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36109.1 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ApiU6ProyectoAgramonCota", "ApiU6ProyectoAgramonCota\ApiU6ProyectoAgramonCota.csproj", "{F497B406-4A81-4074-85B8-7EB02A9C15C9}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F497B406-4A81-4074-85B8-7EB02A9C15C9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F497B406-4A81-4074-85B8-7EB02A9C15C9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F497B406-4A81-4074-85B8-7EB02A9C15C9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F497B406-4A81-4074-85B8-7EB02A9C15C9}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {B2AA7983-87CB-4BEE-A0D0-1271342DA558}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,6 @@
+@ApiU6ProyectoAgramonCota_HostAddress = http://localhost:5084
+
+GET {{ApiU6ProyectoAgramonCota_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
